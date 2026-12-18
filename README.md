@@ -41,7 +41,7 @@ The Power BI dashboard presents:
 - Operating expense trends.
 - Management insights to support financial decision-making.
 
-- ## Dashboard Preview
+ ## Dashboard Preview
 
 ### 1. Landing Page
 ![FinSight Landing Page](./Screenshot%20(72).png)
